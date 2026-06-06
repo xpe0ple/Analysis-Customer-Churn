@@ -102,16 +102,16 @@ The Power BI dashboard contains:
 ```text
 Telco-Customer-Churn-Analysis/
 │
-├── data/
-│   └── TelcoCustomerChurn.csv
+├── Data/
+│   └── Telco-Customer-Churn.csv
 │
-├── sql/
-│   └── churn_analysis.sql
+├── SQL/
+│   └── CustomerChurn.sql
 │
-├── powerbi/
-│   └── Telco_Churn_Dashboard.pbix
+├── PowerBI/
+│   └── ChurnAnalysis.pbix
 │
-├── images/
-│   └── dashboard.png
+├── Images/
+│   └── dashboard.jpeg
 │
 └── README.md
