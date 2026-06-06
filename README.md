@@ -5,6 +5,10 @@
 This project analyzes customer churn in a Telco company using SQL Server and Power BI.  
 The goal of this analysis is to identify customer segments with the highest churn risk and provide business recommendations to reduce churn.
 
+## 📷 Dashboard Preview
+
+![Dashboard Preview](Images/dashboard.jpeg)
+
 ## 🎯 Objectives
 
 - Analyze overall customer churn rate
@@ -92,10 +96,6 @@ The Power BI dashboard contains:
 - Promote Tech Support and Online Security services to reduce churn risk.
 - Create targeted retention campaigns for Senior Citizen customers.
 - Monitor customers with medium to high monthly charges more closely.
-
-## 📷 Dashboard Preview
-
-![Dashboard Preview](Images/dashboard.jpeg)
 
 ## 📁 Repository Structure
 
